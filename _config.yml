@@ -1,0 +1,28 @@
+remote_theme: simplonco/simplonline-ressources-jekyll-theme
+
+title: "Atelier : Chiffrement et hashage"
+description: "Cet atelier a pour but de te faire découvrir les principes de base du chiffrement et du hashage."
+github_org: simplonco
+lang: fr
+
+show_toc: true
+
+readme_index:
+  with_frontmatter: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-remote-theme
+  - jekyll-stepper
